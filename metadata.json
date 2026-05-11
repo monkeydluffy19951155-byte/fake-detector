@@ -1,0 +1,9 @@
+{
+  "name": "Fake Detector",
+  "description": "AI-powered detection of fake images, videos, and news using Gemini models and real-time analysis.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
